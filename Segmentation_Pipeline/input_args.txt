@@ -1,0 +1,4 @@
+--model_path "C:\Users\hcs4mtc\Desktop\Segmentation_Pipeline\nnUNetTrainer__nnUNetResEncUNetXLPlans__2d"
+
+--scan_data "C:\Users\hcs4mtc\Desktop\PipelineOutputTest\NIfTI_Converted"
+
